@@ -1,5 +1,5 @@
 {
-    "version": "2.1.5",
+    "version": "2.1.6",
     "description": "Game accelerator",
     "homepage": "https://github.com/NetchX/Netch",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NetchX/Netch/releases/download/2.1.5/Netch-2.1.5-winui-x64-self-contained.7z",
-            "hash": "8fd333f114beb5f797407f3eea1fba5f6d56df9a770ef2e68631bcc1e07e4b3f"
+            "url": "https://github.com/NetchX/Netch/releases/download/2.1.6/Netch-2.1.6-winui-x64-self-contained.7z",
+            "hash": "795132fc9d0588a83f8dedc13dc3432c533ae64db74b327434b57f52e881db91"
         }
     },
     "pre_install": [
